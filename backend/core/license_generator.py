@@ -59,10 +59,10 @@ def send_license_email(
         return False
     download_url = f"{PUBLIC_BASE_URL.rstrip('/')}/api/payments/download/{download_token}"
     if locale == "en":
-        subject = "DEEPOTUS Video Generator — your license & download link"
+        subject = "Deepotus VideoGini — your license & download link"
         body = (
             f"Hi {customer_name or 'there'},\n\n"
-            f"Thank you for purchasing the DEEPOTUS Video Generator.\n\n"
+            f"Thank you for purchasing Deepotus VideoGini.\n\n"
             f"Your license key:\n  {license_key}\n\n"
             f"Download link (valid 72h):\n  {download_url}\n\n"
             f"Keep your license key safe — it's tied to your machine activation.\n"
@@ -70,10 +70,10 @@ def send_license_email(
             f"— DEEPOTUS / Cabinet ΔΣ\n"
         )
     else:
-        subject = "DEEPOTUS Video Generator — votre licence et lien de téléchargement"
+        subject = "Deepotus VideoGini — votre licence et lien de téléchargement"
         body = (
             f"Bonjour {customer_name or ''},\n\n"
-            f"Merci pour votre achat du DEEPOTUS Video Generator.\n\n"
+            f"Merci pour votre achat de Deepotus VideoGini.\n\n"
             f"Votre clé de licence :\n  {license_key}\n\n"
             f"Lien de téléchargement (valide 72h) :\n  {download_url}\n\n"
             f"Conservez votre clé — elle active le logiciel sur votre machine.\n"
