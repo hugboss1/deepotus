@@ -58,7 +58,7 @@ _log = logger if logger else logging.getLogger("deepotus.stripe")
 # resolve (status polling, webhook, fulfilment).
 PRODUCT_CATALOG: Dict[str, Dict[str, Any]] = {
     "videogen": {
-        "label": "DEEPOTUS Video Generator (one-time license)",
+        "label": "Deepotus VideoGini (one-time license)",
         "amount_eur": 65.00,
         "currency": "eur",
         "requires_shipping": False,

@@ -1287,7 +1287,7 @@ export const translations = {
         steps: [
           { code: "P1", label: "Roman", note: "Épisodes Instagram & YouTube → édition intégrale" },
           { code: "P2", label: "Jeu de plateau", note: "Éditions Fondateur numérotées · livraison fin juin / mi-juillet" },
-          { code: "P3", label: "Video Generator", note: "Disponible · white-label B2B (royaltie 25 %)" },
+          { code: "P3", label: "Deepotus VideoGini", note: "Disponible · white-label B2B (royaltie 25 %)" },
           { code: "P4", label: "Jeu mobile + Web", note: "Live build, version D&D en préparation" },
         ],
       },
@@ -1428,15 +1428,15 @@ export const translations = {
           status: "Pré-commande · Édition Fondateur",
           cta: "Pré-commander",
         },
-        // ----------------- Card 3: Video Generator ----------------------
+        // ----------------- Card 3: Deepotus VideoGini ----------------------
         videogen: {
           badge: "LOGICIEL · VENTE EN PAUSE",
-          title: "DEEPOTUS Video Generator",
+          title: "Deepotus VideoGini",
           subtitle: "Studio local · 9:16 · Avatars parlants · Planificateur",
           pitch:
             "Le studio local qui transforme une image, une news ou une phrase en vidéo 9:16 prête à publier. Avatars parlants, montage par nœuds, planificateur de posts. Tout tourne sur votre machine — vos clés, vos données.",
           price: "Vente en pause",
-          priceNote: "Bientôt disponible sur le site dédié à VideoGen",
+          priceNote: "Bientôt disponible sur le site dédié à Deepotus VideoGini",
           proof:
             "Le contenu de ce site et de nos réseaux sociaux est produit avec ce logiciel.",
           features: {
@@ -1472,7 +1472,7 @@ export const translations = {
             soonNote: "Bientôt disponible. Inscrivez votre demande, nous revenons vers vous.",
             cta: "Nous contacter",
             inquiryPrefill:
-              "Je suis intéressé(e) par la formule abonnement Video Generator ({tier} posts/mois). Merci de me recontacter avec les détails.",
+              "Je suis intéressé(e) par la formule abonnement Deepotus VideoGini ({tier} posts/mois). Merci de me recontacter avec les détails.",
           },
           mockupCaption: "VISUEL PROVISOIRE · CAPTURE D'APP EN PRÉPARATION",
           cta: "Acheter — 65 €",
@@ -1528,7 +1528,7 @@ export const translations = {
       },
       b2b: {
         dialog: {
-          title: "Demande White-label — Video Generator",
+          title: "Demande White-label — Deepotus VideoGini",
           subtitle:
             "Décrivez votre projet. Un membre du Cabinet vous répondra avec un devis (royaltie 25%).",
           nameLabel: "Nom",
@@ -1638,7 +1638,7 @@ export const translations = {
       lead:
         "Paiement traité par Stripe (SCA / 3-D Secure). Le site ne stocke aucune donnée bancaire. Les produits sont des biens réels. Le memecoin reste sur pump.fun (lien sortant) — non vendu ici.",
       product: {
-        videogenLabel: "DEEPOTUS Video Generator",
+        videogenLabel: "Deepotus VideoGini",
         videogenDescription:
           "Licence à vie, achat unique. Lien de téléchargement + clé envoyés par email après paiement.",
         boardgameLabel: "DEEPOTUS — FRAGMENTS · Jeu de plateau",
@@ -2932,7 +2932,7 @@ export const translations = {
         steps: [
           { code: "P1", label: "Novel", note: "Instagram & YouTube episodes → full edition" },
           { code: "P2", label: "Board game", note: "Numbered Founder editions · late June / mid-July shipping" },
-          { code: "P3", label: "Video Generator", note: "Available · B2B white-label (25% royalty)" },
+          { code: "P3", label: "Deepotus VideoGini", note: "Available · B2B white-label (25% royalty)" },
           { code: "P4", label: "Mobile game + Web", note: "Live build, D&D version in preparation" },
         ],
       },
@@ -3074,12 +3074,12 @@ export const translations = {
         },
         videogen: {
           badge: "SOFTWARE · SALES PAUSED",
-          title: "DEEPOTUS Video Generator",
+          title: "Deepotus VideoGini",
           subtitle: "Local studio · 9:16 · Talking avatars · Scheduler",
           pitch:
             "The local studio that turns an image, a piece of news, or a sentence into a 9:16 video ready to publish. Talking avatars, node-based editor, post scheduler. Everything runs on your machine — your keys, your data.",
           price: "Sales paused",
-          priceNote: "Coming soon on VideoGen's own site",
+          priceNote: "Coming soon on Deepotus VideoGini's own site",
           proof:
             "The content of this site and our social networks is produced with this software.",
           features: {
@@ -3115,7 +3115,7 @@ export const translations = {
             soonNote: "Coming soon. Drop your request and we'll get back to you.",
             cta: "Contact us",
             inquiryPrefill:
-              "I'm interested in the Video Generator subscription plan ({tier} posts/month). Please reach out with the details.",
+              "I'm interested in the Deepotus VideoGini subscription plan ({tier} posts/month). Please reach out with the details.",
           },
           mockupCaption: "PROVISIONAL VISUAL · APP SCREENSHOTS COMING",
           cta: "Buy — €65",
@@ -3170,7 +3170,7 @@ export const translations = {
       },
       b2b: {
         dialog: {
-          title: "White-label inquiry — Video Generator",
+          title: "White-label inquiry — Deepotus VideoGini",
           subtitle:
             "Describe your project. A Cabinet member will reply with a quote (25% royalty).",
           nameLabel: "Name",
@@ -3209,7 +3209,7 @@ export const translations = {
       source1: {
         heading: "Source 1 — Product margins",
         body:
-          "Margins from the board game, the video generator, and later from the novel's full download edition, flow to the wallets: they fund the secret project and community returns (rewards, contests, cause). Buying a product funds the rest of the universe — and you see it, in the clear, on this page.",
+          "Margins from the board game, Deepotus VideoGini, and later from the novel's full download edition, flow to the wallets: they fund the secret project and community returns (rewards, contests, cause). Buying a product funds the rest of the universe — and you see it, in the clear, on this page.",
       },
       source2: {
         heading: "Source 2 — Creator fees from the memecoin",
@@ -3279,7 +3279,7 @@ export const translations = {
       lead:
         "Payment processed by Stripe (SCA / 3-D Secure). The site stores no card data. Products are real goods. The memecoin stays on pump.fun (external link) — not sold here.",
       product: {
-        videogenLabel: "DEEPOTUS Video Generator",
+        videogenLabel: "Deepotus VideoGini",
         videogenDescription:
           "Lifetime license, one-time purchase. Download link + key emailed after payment.",
         boardgameLabel: "DEEPOTUS — FRAGMENTS · Board game",

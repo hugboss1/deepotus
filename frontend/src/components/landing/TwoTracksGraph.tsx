@@ -60,7 +60,7 @@ interface LinkDef {
 const NODES: NodeDef[] = [
   { id: "p1", name: "DEEPOTUS · NOVEL", cx: 170, cy: 160, w: 124, h: 174, front: "p1_front", back: "p1_back" },
   { id: "p2", name: "DEEPOTUS · BOARD GAME", cx: 170, cy: 345, w: 124, h: 174, front: "p2_front", back: "p2_back" },
-  { id: "p3", name: "DEEPOTUS · VIDEOGEN", cx: 170, cy: 530, w: 124, h: 174, front: "p3_front", back: "p3_back" },
+  { id: "p3", name: "DEEPOTUS · VIDEOGINI", cx: 170, cy: 530, w: 124, h: 174, front: "p3_front", back: "p3_back" },
   { id: "p4", name: "INSURRECTION · VIDEO GAME", cx: 170, cy: 715, w: 124, h: 174, front: "p4_front", back: "p4_back" },
   { id: "acq", name: "Σ2 · ACQUISITION", cx: 640, cy: 438, w: 152, h: 214, front: "acq_front", back: "acq_back" },
   { id: "b1", name: "Σ1 · FOUNDATION", cx: 1110, cy: 160, w: 124, h: 174, front: "b1_front", back: "b1_back" },

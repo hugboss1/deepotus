@@ -105,7 +105,7 @@ except ImportError:
     # Mirrors PRODUCT_CATALOG labels; falls back to a generic name. Kept
     # here (not imported) so this module stays dependency-free.
     _PRODUCT_NAMES: Dict[str, str] = {
-        "videogen": "DEEPOTUS Video Generator (one-time license)",
+        "videogen": "Deepotus VideoGini (one-time license)",
         "boardgame": "DEEPOTUS — FRAGMENTS (board game, founder edition)",
     }
 
